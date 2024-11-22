@@ -1,0 +1,1 @@
+![Sample](https://github.com/arsen-simonyan/ProgressButton/blob/main/screenshots/intro.gif)
